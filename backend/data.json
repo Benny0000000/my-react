@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mi6fsbh0",
+    "type": "income",
+    "amount": 999,
+    "description": "ada",
+    "category": "",
+    "date": "2025-02-22"
+  },
+  {
+    "id": "mi6fskrv",
+    "type": "expense",
+    "amount": 33333,
+    "description": "adad",
+    "category": "chakula",
+    "date": "2025-11-19"
+  },
+  {
+    "id": "mi6fxfly",
+    "type": "income",
+    "amount": 20000,
+    "description": "nauli",
+    "category": "",
+    "date": "2025-11-19"
+  },
+  {
+    "id": "mi6fxycb",
+    "type": "income",
+    "amount": 12500,
+    "description": "ada",
+    "category": "",
+    "date": "2025-11-19"
+  },
+  {
+    "id": "mi6fy8ex",
+    "type": "expense",
+    "amount": 100,
+    "description": "vocha",
+    "category": "malipo",
+    "date": "2025-11-19"
+  },
+  {
+    "type": "income",
+    "amount": 10000,
+    "description": "ada",
+    "category": "",
+    "date": "2025-11-20",
+    "id": "mi77szah"
+  },
+  {
+    "type": "income",
+    "amount": 100,
+    "description": "ada",
+    "category": "",
+    "date": "2025-11-20",
+    "id": "mi786y4t"
+  }
+]
